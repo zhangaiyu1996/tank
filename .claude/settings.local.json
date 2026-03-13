@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd E:/IdeaProjects/personal/tank && ./gradlew build 2>&1)",
+      "Bash(cd E:/IdeaProjects/personal/tank && timeout 5 ./gradlew run 2>&1 || true)",
+      "Bash(cd E:/IdeaProjects/personal/tank && ./gradlew jar 2>&1)",
+      "Bash(cd E:/IdeaProjects/personal/tank && java -cp \"build/classes/java/main;build/resources/main\" cn.com.zhangaiyu.tank.TankGame 2>&1 || echo \"Exit code: $?\")",
+      "Bash(cd E:/IdeaProjects/personal/tank && java -cp \"build/classes/java/main;build/resources/main\" cn.com.zhangaiyu.tank.TankGame 2>&1)",
+      "Bash(cd E:/IdeaProjects/personal/tank && ./gradlew build 2>&1 && echo \"Build complete\")"
+    ]
+  }
+}
